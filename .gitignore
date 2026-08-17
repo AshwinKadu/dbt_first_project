@@ -1,0 +1,27 @@
+.venv/
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# dbt credentials
+profiles.yml
+
+# dbt user configuration
+.user.yml
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
